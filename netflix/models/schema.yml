@@ -1,0 +1,16 @@
+models:
+  - name: dim_movies
+    description: "Dimension table for movies"
+    columns:
+      - name: movie_id
+        description: "Unique identifier for each movie"
+        tests:
+          - not_null
+      - name: movie_title
+        description: "Title of the movie"
+        tests:
+          - not_null
+      - name: genre_array
+        description: "Genres associated with the movie"
+      - name: genres
+        description: "Genres associated with the movie in a string format"

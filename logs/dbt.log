@@ -1,0 +1,107 @@
+[0m16:49:04.640905 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DFA25F830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DFA909D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DF8476720>]}
+
+
+============================== 16:49:04.670585 | f9e07289-cded-4aca-82e3-28adb1d9b413 ==============================
+[0m16:49:04.670585 [info ] [MainThread]: Running with dbt=1.11.10
+[0m16:49:04.689241 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ganes\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:49:41.629223 [debug] [MainThread]: Starter project path: C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\include\starter_project
+[0m16:49:41.711252 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:49:41.712255 [info ] [MainThread]: Setting up your profile.
+[0m16:49:46.804196 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:49:46.806194 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:49:46.808726 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:51:20.618389 [error] [MainThread]: Encountered an error:
+
+[0m16:51:20.628389 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 116, in generate_target_from_input
+    target = self.generate_target_from_input(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\click\termui.py", line 179, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\click\termui.py", line 162, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m16:51:20.632388 [debug] [MainThread]: Command `dbt init` failed at 16:51:20.631389 after 136.95 seconds
+[0m16:51:20.632388 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DFA6463C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DFD711E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022DFD6E78C0>]}
+[0m16:51:20.633389 [debug] [MainThread]: Flushing usage events
+[0m16:51:32.459676 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF234890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF19C6E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF19E300>]}
+
+
+============================== 16:51:32.470672 | ded1a5dd-3066-4e56-8484-c0e55a8fecbd ==============================
+[0m16:51:32.470672 [info ] [MainThread]: Running with dbt=1.11.10
+[0m16:51:32.471672 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ganes\\.dbt', 'invocation_command': 'dbt init netflix', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:51:32.522373 [info ] [MainThread]: A project called netflix already exists here.
+[0m16:51:32.524091 [debug] [MainThread]: Command `dbt init` succeeded at 16:51:32.523492 after 0.42 seconds
+[0m16:51:32.524677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF1FE510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF1FD760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014ECF54CCE0>]}
+[0m16:51:32.525265 [debug] [MainThread]: Flushing usage events
+[0m16:51:33.462530 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:52:01.927590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA7037F0B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA70589C40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA6E286B10>]}
+
+
+============================== 16:52:01.936637 | 45ab31bf-0a6d-4b34-80ad-5606bff6ff45 ==============================
+[0m16:52:01.936637 [info ] [MainThread]: Running with dbt=1.11.10
+[0m16:52:01.937601 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ganes\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init netflix', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:52:01.978650 [debug] [MainThread]: Starter project path: C:\Users\ganes\luffy\ana\envs\netflix_dbt\Lib\site-packages\dbt\include\starter_project
+[0m16:52:02.006651 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:52:02.008691 [info ] [MainThread]: Setting up your profile.
+[0m16:52:12.986339 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:52:12.987340 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:52:12.988341 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:53:23.621731 [info ] [MainThread]: Profile netflix written to C:\Users\ganes\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:53:23.623950 [debug] [MainThread]: Command `dbt init` succeeded at 16:53:23.622737 after 82.03 seconds
+[0m16:53:23.623950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA6FEAB8C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA72C22420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA723680B0>]}
+[0m16:53:23.624713 [debug] [MainThread]: Flushing usage events
+[0m16:53:24.709003 [debug] [MainThread]: An error was encountered while trying to flush usage events

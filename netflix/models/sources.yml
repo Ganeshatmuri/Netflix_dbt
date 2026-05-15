@@ -1,0 +1,35 @@
+version : 2
+sources:
+  - name: netflix
+    description: "Netflix data source"
+    schema: raw
+    tables:
+      - name: movies
+        identifier: raw_movies
+        description: "Table containing movie information"
+        columns:
+          - name: movie_id
+            description: "Unique identifier for each movie"
+          - name: title
+            description: "Title of the movie"
+          - name: genre
+            description: "Genre of the movie"
+          - name: release_year
+            description: "Year the movie was released"
+          - name: rating
+            description: "Average rating of the movie"
+      - name: ratings
+        identifier: raw_ratings
+        description: "Table containing user ratings for movies"
+        columns:
+          - name: rating_id
+            description: "Unique identifier for each rating"
+          - name: user_id
+            description: "Identifier for the user who gave the rating"
+          - name: movie_id
+            description: "Identifier for the movie that was rated"
+          - name: rating
+            description: "Rating given by the user to the movie"
+          - name: timestamp
+            description: "Time when the rating was given"
+      
